@@ -10,7 +10,7 @@ Im interested in machine learning and open source.
 ---
 ## Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=plastic)](https://linkedin.com/in/theshxbhway) [![Email](https://img.shields.io/badge/Email-D14836?style=plastic&logo=gmail&logoColor=white)](mailto:theshxbhway@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=plastic)](https://linkedin.com/in/theshxbhway) [![Email](https://img.shields.io/badge/Email-D14836?style=plastic&logo=gmail&logoColor=white)](mailto:theshxbhway@gmail.com) [![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=white)]([https://x.com/your-username](https://x.com/TheShubhWayyy)
 
 ## About me
 Pursuing Bachelors in Electronics and Communication Engineering.
