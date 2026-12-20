@@ -8,7 +8,7 @@ Im interested in machine learning and open source.
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) &nbsp;&nbsp;
 
 ---
-## Connect
+## Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=plastic)](https://linkedin.com/in/theshxbhway) [![Email](https://img.shields.io/badge/Email-D14836?style=plastic&logo=gmail&logoColor=white)](mailto:theshxbhway@gmail.com)
 
