@@ -10,8 +10,10 @@ Im interested in machine learning and open source.
 ---
 ## Connect
 
-**Email:** theshxbhway@gmail.com
-**LinkedIn:** https://linkedin.com/in/theshxbhway   
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=plastic)](https://linkedin.com/in/theshxbhway) [![Email](https://img.shields.io/badge/Email-D14836?style=plastic&logo=gmail&logoColor=white)](mailto:theshxbhway@gmail.com)
+
+## About me
+
 
 ---
 ### Projects 
