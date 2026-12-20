@@ -17,11 +17,11 @@ Pursuing Bachelors in Electronics and Communication Engineering.
 
 ---
 ### Projects 
-Made a 2d snake and a 2d car car game using raylib library.
+Made a 2D Snake and a 2D Car game using Raylib library.
 
 ---
 ### Current goals 
-Current goal is to contribute to Open Source more and more. 
+Current goal is to contribute to Open Source. 
 
 
 
