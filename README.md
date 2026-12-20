@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Shubh
+---
 
-<!--
-**theshxbhway/theshxbhway** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+### Tech Stack
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white) &nbsp;&nbsp;
+![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white) &nbsp;&nbsp;
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) &nbsp;&nbsp;
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Connect
+
+**Email:** theshxbhway@gmail.com
+**LinkedIn:** https://linkedin.com/in/theshxbhway   
+
+### Featured projects : 
+Made a Monte-Carlo Portfolio Risk Simulator using NumPy 
+
+### Current goals :
+Current goal is to contribute to Open Source more and more. 
+
+
+
+
+
